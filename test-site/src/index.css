@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --color-ink: #1a1a1a;
+  --color-paper: #faf9f7;
+  --color-muted: #6b6560;
+  --color-accent: #c4430a;
+  --color-border: #e3dfd9;
+}
+
+html {
+  font-family: "Georgia", serif;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  line-height: 1.6;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: white;
+}

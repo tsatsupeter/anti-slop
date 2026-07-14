@@ -64,6 +64,12 @@ A very recognizable overall shape: rigid formulaic structure, especially in sect
 
 Hallucinated facts and citations that look plausible but don't actually exist — fabricated sources, invented quotes, or references that don't support the claim they're attached to.
 
+---
+
+## Web-Specific Copy Defaults
+
+The sections below (3a-3d) cover web and marketing copy patterns specifically, complementing the general AI writing tells above.
+
 ## 3a. Sentence-shape cliches
 
 - "In today's fast-paced/digital/ever-changing world..." — any throat-clearing opener that establishes context instead of stating a claim.

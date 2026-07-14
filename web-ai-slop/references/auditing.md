@@ -37,6 +37,12 @@ This is the layer pure code-scanning tools can't see, and arguably the most reli
 
 ---
 
+## Section 14 — Repository & Deploy Permissions
+
+Don't run `git init`, `git add`, or `git commit` on the user's behalf, and don't push or deploy anything without being explicitly asked to. Do the work, leave the repository actions to the user.
+
+---
+
 ## Section 15 — Illustrative Failure Cases
 
 ### Failure Case 1: Generic Copy & Storytelling (Fails Section 3)
@@ -74,3 +80,18 @@ export default function UserList() {
 ```
 
 **Why it fails:** Unused imports (axios, lodash), generic naming (dataList), and obvious line-by-line comments (// state for users, // fetch user data, /* loop through users */).
+
+### Failure Case 3: Visual Design Defaults (Fails Section 1)
+
+**The Default SaaS Hero:**
+```
+- Full-viewport hero with purple-to-blue gradient blob background
+- "Supercharge Your Workflow" headline in Inter 700
+- Two pill-shaped CTA buttons: "Get Started" / "Learn More"
+- 3-column bento grid of glassmorphism feature cards below
+- Each card: Lucide icon + 3 lines of generic benefit copy
+- Testimonial carousel with circular stock-photo avatars
+- 3-tier pricing with "Most Popular" badge on the middle tier
+```
+
+**Why it fails:** Matches 7+ items from Section 1 simultaneously: gradient blob (1b), bento grid (1c), glassmorphism cards (1c), pill buttons (1c), 3-tier pricing (1c), icon-for-everything (1a), Inter-only typography (2b). No design decision was made; every element is the statistical average.

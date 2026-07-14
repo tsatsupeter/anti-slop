@@ -16,6 +16,22 @@ These are failures that cut across every technical discipline.
 - Standardized/Generic Variable Names — variable names that are too theoretically "perfect" or generic across modules (e.g., `const dataList = ...`, `const isLoaded = ...`, `const resultObj = ...` when domain-specific names like `reconSummary` or `hasFetchedProfile` add clarity).
 - Unused Import & Property Bloat — importing libraries (e.g. lodash, axios) or properties that are never used in the file, simply because they were part of the AI's boilerplate template.
 
+## Scaffolding & Tooling Defaults
+
+When scaffolding a new project (e.g., `npm create vite@latest`), CLI tools present choices the user may not understand. Don't leave them stranded at a prompt. Pick the right default and state why in one line.
+
+| Decision | Pick | Reason |
+|---|---|---|
+| Linter | **Oxlint** over ESLint | Faster (written in Rust), zero-config, catches the same issues for most projects. ESLint only if you need plugin ecosystems (e.g., eslint-plugin-react-hooks custom rules). |
+| Framework template | **React + TypeScript** (`react-ts`) | Type safety from day one costs nothing at scaffold time; removing types later is easy, adding them later is painful. |
+| Package manager | **pnpm** if available, else npm | Faster installs, strict dependency resolution, disk-efficient. Falls back to npm for broadest compatibility. |
+| CSS approach | **Tailwind CSS** | Utility-first avoids naming problems and dead CSS. Add it immediately after scaffold; don't defer. |
+| Test runner | **Vitest** | Native Vite integration, same config, fast. No reason to reach for Jest in a Vite project. |
+| Formatter | **Prettier** (or Biome) | Formatting arguments waste time. Pick one, add `.prettierrc`, never discuss tabs vs. spaces again. Biome if you want linting + formatting in one Rust binary. |
+| Node version file | **`.nvmrc`** | Pin the Node version from the start. One line: `20` or `22`. Prevents "works on my machine" drift. |
+
+**Rule:** When a CLI prompt appears, select the recommended option and move on. State your pick in one sentence. Don't ask the user to choose between options they lack context to evaluate.
+
 ## Illustrative Failure Case
 
 ```javascript

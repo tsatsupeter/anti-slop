@@ -1,7 +1,5 @@
 ---
-name: stop-slop
-description: Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells.
-trigger: Writing prose, editing drafts, reviewing content for AI patterns
+description: Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells. Trigger when writing prose, editing drafts, or reviewing content for AI patterns.
 ---
 
 # Stop Slop
@@ -101,9 +99,9 @@ Changes: Eliminated jargon entirely. Core message in six words.
 "Speed. Quality. Cost. You can only pick two. That's it. That's the tradeoff."
 
 **After:**
-"Speed, quality, cost—pick two."
+"Speed, quality, cost. Pick two."
 
-Changes: Single sentence. No performative emphasis.
+Changes: Single sentence. No performative emphasis. No em dash.
 
 ### Example 5: Rhetorical Setup
 
@@ -114,3 +112,23 @@ Changes: Single sentence. No performative emphasis.
 "The best teams optimize for learning, not productivity."
 
 Changes: Direct claim. No rhetorical scaffolding.
+
+### Example 6: False Agency
+
+**Before:**
+"The conversation naturally shifts toward solutions. The culture evolves. Trust emerges over time."
+
+**After:**
+"You steer the conversation toward solutions. Your team changes its habits. You earn trust over months of consistent follow-through."
+
+Changes: Named the human actors. Conversations don't shift on their own; someone steers them.
+
+### Example 7: Narrator-from-a-Distance
+
+**Before:**
+"Nobody designed the modern open office to destroy focus. It happened gradually. People adapted. The consequences became clear only later."
+
+**After:**
+"You didn't choose an open office to destroy your team's focus. Facilities chose it for cost. Your team adapted by wearing headphones. Two years later, you noticed the deep work had stopped."
+
+Changes: Put the reader in the room. Named specific actors, specific timeline, specific adaptation.

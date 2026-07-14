@@ -1,5 +1,5 @@
 ---
-description: Deploy a Vite/React or TanStack Start site to Cloudflare Pages with native GitHub integration and auto-deploy on push
+description: Deploy a Vite/React or TanStack Start site to Cloudflare Pages with native GitHub integration and auto-deploy on push. Covers SPA (client-side) and SSR (TanStack Start) variants.
 ---
 
 # Deploy to Cloudflare Pages with Native GitHub Integration
@@ -189,3 +189,22 @@ npx wrangler pages project delete PROJECT_NAME --yes
 ```
 
 Do NOT use `wrangler pages project create` — that creates a "direct upload" project without GitHub integration. Always use the API method above for native GitHub integration.
+
+## TanStack Start / SSR Variant
+
+For TanStack Start projects with server-side rendering:
+
+- **Build command:** `npm run build` (outputs to `.output/`)
+- **Destination dir:** `.output/public` (or use Cloudflare's "Functions" directory at `.output/server`)
+- **Compatibility flags:** Add `nodejs_compat` in `wrangler.toml` for Node.js API access
+- **Skip `_redirects`:** SSR handles routing via Cloudflare Functions, not client-side redirects
+- **wrangler.toml:** Required for SSR projects:
+
+```toml
+name = "PROJECT_NAME"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".output/public"
+```
+
+Refer to TanStack Start's Cloudflare deployment docs for the latest adapter configuration.

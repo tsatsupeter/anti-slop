@@ -1,7 +1,5 @@
 ---
-name: web-ai-slop
-description: Filters web output against a multi-discipline checklist of AI default patterns. Use before shipping any design, copy, UI code, infrastructure config, or documentation. Trigger when the user asks for something 'premium' or 'not AI-looking', when you're about to reach for a glowing gradient, bento grid, SaaS empowerment copy, a 3-tier pricing section, a 3-stage CI/CD YAML, or a god component.
-trigger: Building websites, UI components, writing copy, infrastructure config, documentation
+description: Filters web output against a multi-discipline checklist of AI default patterns. Use before shipping any design, copy, UI code, infrastructure config, or documentation. Trigger when building websites, UI components, writing copy, infrastructure config, or documentation. Also trigger when the user asks for something 'premium' or 'not AI-looking', or when you're about to reach for a glowing gradient, bento grid, SaaS empowerment copy, a 3-tier pricing section, a 3-stage CI/CD YAML, or a god component.
 ---
 
 # Web AI Slop — The Practitioner's Anti-Default Checklist
@@ -25,7 +23,7 @@ A trained filter, not a style guide. This skill exists because language models c
 - `references/documentation.md` — Section 7: Documentation and content strategy defaults
 - `references/code-quality.md` — Section 8: Cross-discipline code quality failures
 - `references/self-check.md` — Section 9-10: Final self-check questions and pushback handling
-- `references/auditing.md` — Sections 11-15: Auditing sites you didn't build
+- `references/auditing.md` — Sections 11-15: Auditing sites you didn't build, repository permissions, failure cases
 
 ## The Final Self-Check (Quick Version)
 
@@ -47,7 +45,3 @@ If the user says "this still looks AI-generated," "this is generic slop," "this 
 **Do:** Name the specific item from the checklist that you defaulted to. State it explicitly: "I defaulted to [pattern]. The replacement decision is [specific, justified alternative]." Then rebuild from that replacement decision, not from the previous draft with surface changes applied.
 
 The difference between a 40-year practitioner and a model generating defaults is not technique — it is the willingness to throw away a draft that has no specific reason to exist.
-
-## Section 14 — Repository & Deploy Permissions
-
-Don't run `git init`, `git add`, or `git commit` on the user's behalf, and don't push or deploy anything without being explicitly asked to. Do the work, leave the repository actions to the user.
